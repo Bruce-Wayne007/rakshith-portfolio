@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Placeholder for Google Prompt Wars event photo">
+  <rect width="800" height="500" fill="#121212" />
+  <g stroke="#262626" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100" />
+    <line x1="0" y1="200" x2="800" y2="200" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="400" x2="800" y2="400" />
+    <line x1="160" y1="0" x2="160" y2="500" />
+    <line x1="320" y1="0" x2="320" y2="500" />
+    <line x1="480" y1="0" x2="480" y2="500" />
+    <line x1="640" y1="0" x2="640" y2="500" />
+  </g>
+  <rect x="28" y="28" width="744" height="444" fill="none" stroke="#E10600" stroke-width="2" />
+  <rect x="48" y="48" width="164" height="30" fill="#E10600" />
+  <text x="130" y="68" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">04 / EVENT PHOTO</text>
+  <text x="400" y="235" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" letter-spacing="2">GOOGLE PROMPT WARS</text>
+  <text x="400" y="278" text-anchor="middle" fill="#B3B3B3" font-family="system-ui, -apple-system, sans-serif" font-size="16">[TODO: Replace /public/images/event-google-prompt-wars.svg with your photo]</text>
+</svg>
