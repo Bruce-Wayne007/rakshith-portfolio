@@ -141,7 +141,7 @@ export const portfolioData: PortfolioData = {
     siteTitle: "A. J. Rakshith Kumar — Data Science & ML Portfolio",
     description:
       "Portfolio of A. J. Rakshith Kumar, a Data Science & ML student seeking internships and real-time projects.",
-    siteUrl: "https://example.vercel.app", // [TODO] Replace with your deployed Vercel URL
+    siteUrl: "https://rakshith-portfolio-nine.vercel.app",
     ogTitle: "A. J. RAKSHITH KUMAR",
     ogSubtitle: "Data Science & ML Student · Internships & Real-Time Projects",
   },
@@ -187,11 +187,12 @@ export const portfolioData: PortfolioData = {
       {
         label: "Featured Builds",
         value: "03",
-        note: "RedLine · AirSense · DBMS HMS",
+        note: "RedLine · AirSense · Shadow Rival",
       },
       {
         label: "Degree",
         value: "B.Tech CSE",
+        // Check this year against your actual graduation year.
         note: "Class of 2029",
       },
     ],
@@ -201,7 +202,7 @@ export const portfolioData: PortfolioData = {
     sectionNumber: "02",
     title: "Builds",
     subtitle:
-      "Selected engineering and data projects. Replace [TODO] fields in /content/data.ts with your exact stack, metrics, and links.",
+      "Selected engineering and data projects, from data pipelines and ML models to real-time interactive systems.",
     projects: [
       {
         id: "redline",
@@ -233,40 +234,32 @@ export const portfolioData: PortfolioData = {
         status: "shipped",
         enabled: true,
         problem:
-          "[TODO: Describe the air-quality / sensing problem AirSense addresses.]",
+          "City-wide air quality numbers hide big differences between neighbourhoods, so people can't tell how polluted the air will be where they actually live, work or travel.",
         whatIBuilt:
-          "[TODO: Describe the AirSense workflow, forecasting/monitoring logic, and interface.]",
-        techStack: ["[TODO: Python / ML]", "[TODO: Data Source / API]", "[TODO: Visualization]"],
-        result: "[TODO: Add one verified outcome or metric for AirSense.]",
-        liveUrl: "", // [TODO] Add live deployment URL
-        githubUrl: "", // [TODO] Add GitHub repo URL
-      },
-      {
-        id: "dbms-hotel-management",
-        title: "DBMS Hotel Management System",
-        status: "shipped",
-        enabled: true,
-        problem:
-          "[TODO: Describe the operational/booking/schema problem this DBMS project solves.]",
-        whatIBuilt:
-          "[TODO: Describe the relational schema, queries/transactions, and user interface you built.]",
-        techStack: ["[TODO: SQL / RDBMS]", "[TODO: Backend]", "[TODO: Frontend]"],
-        result: "[TODO: Add one verified outcome, e.g., normalized tables, query scope, or demo status.]",
-        liveUrl: "", // [TODO] Add live deployment URL (or leave empty if local-only)
-        githubUrl: "", // [TODO] Add GitHub repo URL
+          "A hyperlocal air quality forecaster that predicts AQI per neighbourhood across multiple cities, with a purpose-built database and a dashboard, deployed entirely on Vercel.",
+        // TODO: replace with the exact tools you used (model, data source, charts).
+        techStack: ["Python", "Machine Learning", "AQI data APIs", "Vercel"],
+        // TODO: replace with one real metric from your evaluation (e.g. MAE vs a baseline).
+        result:
+          "Forecasts AQI at neighbourhood level for multiple cities, deployed live on Vercel.",
+        liveUrl: "", // TODO: add your AirSense Vercel URL
+        githubUrl: "", // TODO: add your AirSense GitHub repo URL
       },
       {
         id: "shadow-rival",
-        title: "Shadow Rival (in progress)",
+        title: "Shadow Rival",
         status: "in-progress",
-        // Flip `enabled` to `true` when you are ready to display Shadow Rival on your portfolio.
-        enabled: false,
-        problem: "[TODO: Problem statement for Shadow Rival.]",
-        whatIBuilt: "[TODO: What you are currently building.]",
-        techStack: ["[TODO: Tech 1]", "[TODO: Tech 2]"],
-        result: "[TODO: Current milestone or early benchmark.]",
-        liveUrl: "",
-        githubUrl: "",
+        enabled: true,
+        problem:
+          "Solo shadowboxing has no feedback and no opponent, so players repeat the same habits and stop improving.",
+        whatIBuilt:
+          "A webcam shadowboxing game where the opponent learns your habits, such as your favourite combos and your timing, and adapts its attacks and defence to exploit them.",
+        // TODO: replace with the exact tools you are using.
+        techStack: ["Webcam input", "Real-time pose tracking", "Adaptive opponent logic"],
+        result:
+          "In progress: building the first playable prototype. Live demo coming soon.",
+        liveUrl: "", // TODO: add the Vercel URL once deployed
+        githubUrl: "", // TODO: add the GitHub repo URL
       },
     ],
   },
@@ -281,33 +274,34 @@ export const portfolioData: PortfolioData = {
         id: "ideas-tih",
         role: "Data Science Intern",
         organization: "IDEAS-TIH (ISI Kolkata)",
-        period: "[TODO: Month Year – Month Year]",
-        location: "[TODO: Kolkata / Remote]",
+        period: "Sep 2026 – Oct 2026",
+        // Change to "Remote" or "Kolkata" if you want to be specific.
+        location: "India",
         summary:
-          "[TODO: One-sentence summary of your internship scope at IDEAS-TIH, Indian Statistical Institute Kolkata.]",
+          "Completed a 4-week Data Science internship at IDEAS-TIH, Indian Statistical Institute Kolkata, centred on an e-commerce customer conversion analytics project.",
         highlights: [
-          "[TODO: Dataset, preprocessing, or exploratory analysis task you completed.]",
-          "[TODO: Model, evaluation, or deliverable you contributed to.]",
-          "[TODO: Key takeaway or engineering habit learned during the internship.]",
+          "Project: E-Commerce Customer Conversion Analytics.",
+          "Final evaluation: Excellent, with a score of 96/100.",
+          // TODO: add one bullet on what you actually did (dataset, analysis, model, or a key finding).
         ],
       },
     ],
     certifications: [
       {
         id: "hp-life",
-        title: "HP LIFE Certification",
+        title: "HP LIFE: Data Science & Analytics",
         issuer: "HP LIFE",
-        date: "[TODO: Month Year]",
-        credentialUrl: "", // [TODO] Add certificate verification URL
-        note: "[TODO: Add exact HP LIFE course name and one-line summary.]",
+        date: "June 2025",
+        credentialUrl: "", // TODO: add certificate verification URL
+        note: "Certification in data science and analytics fundamentals.",
       },
       {
         id: "freedom-with-ai",
         title: "Freedom with AI Masterclass",
         issuer: "Freedom with AI",
-        date: "[TODO: Month Year]",
-        credentialUrl: "", // [TODO] Add certificate URL if available
-        note: "[TODO: Add key AI workflow or prompting topics covered.]",
+        date: "May 2025",
+        credentialUrl: "", // TODO: add certificate URL if available
+        note: "Masterclass on practical AI workflows and tools.",
       },
     ],
   },
@@ -321,26 +315,14 @@ export const portfolioData: PortfolioData = {
       {
         id: "google-prompt-wars",
         title: "Google Prompt Wars",
-        role: "[TODO: Participant / Team Member]",
-        date: "[TODO: Month Year]",
+        role: "Volunteer · Social Media, Tech Support & Design",
+        date: "2026",
         summary:
-          "[TODO: Describe what your team tackled at Google Prompt Wars and how you collaborated under time constraints.]",
+          "Helped run Google Prompt Wars at ACE Engineering College: promoted the event through Instagram reels, supported the technical team on the event day, and designed posters.",
+        // TODO: replace this placeholder with a real event photo in /public/images/ and update the path.
         imageSrc: "/images/event-google-prompt-wars.svg",
-        imageAlt:
-          "Placeholder graphic for Google Prompt Wars event photo — replace with actual event photo",
-        caption: "[TODO: Replace /public/images/event-google-prompt-wars.svg with your event photo and caption.]",
-      },
-      {
-        id: "teamwork-activity-2",
-        title: "[TODO: Add Another Event or Team Activity]",
-        role: "[TODO: Your Role]",
-        date: "[TODO: Month Year]",
-        summary:
-          "[TODO: Describe another hackathon, student club activity, or team project here.]",
-        imageSrc: "/images/event-teamwork-placeholder.svg",
-        imageAlt:
-          "Placeholder graphic for teamwork and event activity photo — replace with actual photo",
-        caption: "[TODO: Replace /public/images/event-teamwork-placeholder.svg with your real photo.]",
+        imageAlt: "Google Prompt Wars event at ACE Engineering College",
+        caption: "Volunteering at Google Prompt Wars, ACE Engineering College.",
       },
     ],
   },
@@ -351,34 +333,37 @@ export const portfolioData: PortfolioData = {
     subtitle: "Background, focus, and core technical toolkit.",
     story: [
       "I am A. J. Rakshith Kumar, a data science and machine learning student interested in turning messy data into clear, working software.",
-      "[TODO: Add 2–3 sentences about your academic path, why you got into ML/data science, and how you approach building projects.]",
+      "I am a B.Tech CSE student at ACE Engineering College. I learn by building end to end, from raw data and a database to a trained model and a deployed dashboard, as in RedLine and AirSense.",
     ],
     lookingFor:
       "Currently looking for Data Science / Machine Learning internships and real-time project collaborations.",
+    // Only list skills you can discuss confidently in an interview. Add or remove as needed.
     skills: [
       {
         category: "Data Science & ML",
         items: [
-          "[TODO: Python]",
-          "[TODO: Pandas / NumPy]",
-          "[TODO: Scikit-learn]",
-          "[TODO: Model Evaluation]",
+          "Python",
+          "LightGBM",
+          "SHAP explainability",
+          "Model evaluation (MAE, accuracy, baselines)",
         ],
       },
       {
         category: "Data & Databases",
         items: [
-          "[TODO: SQL]",
-          "[TODO: Relational Schema Design]",
-          "[TODO: Data Cleaning & EDA]",
+          "SQL",
+          "SQLite",
+          "Relational schema design",
+          "Data cleaning & EDA",
         ],
       },
       {
         category: "Web & Tooling",
         items: [
-          "[TODO: Git & GitHub]",
-          "[TODO: Next.js / TypeScript]",
-          "[TODO: Linux / CLI]",
+          "Git & GitHub",
+          "FastAPI",
+          "Next.js / TypeScript",
+          "Leaflet & Plotly dashboards",
         ],
       },
     ],
@@ -390,18 +375,18 @@ export const portfolioData: PortfolioData = {
     subtitle:
       "Best way to reach me for internship roles, real-time ML projects, or collaborations.",
     availabilityNote:
-      "[TODO: Add preferred start date, location preference (remote / hybrid / city), or response time.]",
-    email: "[TODO: your.email@example.com]",
-    linkedinUrl: "", // [TODO] e.g. "https://www.linkedin.com/in/your-handle"
-    linkedinLabel: "[TODO: linkedin.com/in/your-handle]",
-    githubUrl: "", // [TODO] e.g. "https://github.com/your-handle"
-    githubLabel: "[TODO: github.com/your-handle]",
-    location: "[TODO: City, India]",
+      "Looking for ML / data science internships and real-time projects. Email is the fastest way to reach me.",
+    email: "rakshithsom978@gmail.com",
+    linkedinUrl: "https://www.linkedin.com/in/rakshith-kumar-536a84382/",
+    linkedinLabel: "linkedin.com/in/rakshith-kumar-536a84382",
+    githubUrl: "https://github.com/Bruce-Wayne007",
+    githubLabel: "github.com/Bruce-Wayne007",
+    location: "Hyderabad, India",
   },
 
   footer: {
     year: "2026",
     copyrightName: "A. J. Rakshith Kumar",
-    note: "Built with Next.js, TypeScript, and Tailwind CSS. Edit all text in /content/data.ts.",
+    note: "Built with Next.js, TypeScript, and Tailwind CSS.",
   },
 };
