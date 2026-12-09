@@ -269,20 +269,19 @@ export const portfolioData: PortfolioData = {
     title: "Internship & Learning",
     subtitle:
       "Applied data science training and focused certifications.",
-    internships: [
+        internships: [
       {
         id: "ideas-tih",
         role: "Data Science Intern",
-        organization: "IDEAS-TIH (ISI Kolkata)",
-        period: "Sep 2026 – Oct 2026",
-        // Change to "Remote" or "Kolkata" if you want to be specific.
-        location: "India",
+        organization: "IDEAS-TIH, Indian Statistical Institute Kolkata",
+        period: "21 Sep 2026 – 18 Oct 2026",
+        location: "Online",
         summary:
-          "Completed a 4-week Data Science internship at IDEAS-TIH, Indian Statistical Institute Kolkata, centred on an e-commerce customer conversion analytics project.",
+          "Completed the 4-Week Autumn Internship Programme in Data Science 2026 at IDEAS-TIH, ISI Kolkata, mentored by Dr. Chandan Biswas. Rated Excellent with 96/100.",
         highlights: [
-          "Project: E-Commerce Customer Conversion Analytics.",
-          "Final evaluation: Excellent, with a score of 96/100.",
-          // TODO: add one bullet on what you actually did (dataset, analysis, model, or a key finding).
+          "Two weeks of training covering Python for data science, statistics, machine learning fundamentals, and an introduction to LLMs and agentic AI.",
+          "Individually completed two weeks of project work on E-Commerce Customer Conversion Analytics, covering data collection, analysis, coding, and report writing.",
+          "About 60 hours in total. Project assessment: 96 out of 100 (Excellent). Certificate issued 29 Oct 2026.",
         ],
       },
     ],
