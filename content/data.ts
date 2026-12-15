@@ -192,8 +192,7 @@ export const portfolioData: PortfolioData = {
       {
         label: "Degree",
         value: "B.Tech CSE",
-        // Check this year against your actual graduation year.
-        note: "Class of 2029",
+        note: "ACE Engineering College · 2025–2029",
       },
     ],
   },
@@ -323,19 +322,43 @@ export const portfolioData: PortfolioData = {
     sectionNumber: "04",
     title: "Events & Teamwork",
     subtitle:
-      "Competitions, workshops, and collaborative builds outside the classroom.",
+      "Competitions, tech fests, and large-scale events where I supported operations and teams.",
     items: [
+      {
+        id: "creators-growth-3",
+        title: "Creators Growth 3.0",
+        role: "POC of Crowd Management",
+        date: "13 Dec 2026",
+        summary:
+          "Served as Point of Contact (POC) for Crowd Management at Creators Growth 3.0 in Hyderabad, a large regional creator and entrepreneurship summit bringing together hundreds of creators, speakers, and founders for sessions and networking.",
+        // TODO: replace with your Creators Growth 3.0 photo in /public/images/
+        imageSrc: "/images/event-creators-growth.svg",
+        imageAlt: "Creators Growth 3.0 event in Hyderabad",
+        caption: "POC of Crowd Management at Creators Growth 3.0, Hyderabad.",
+      },
       {
         id: "google-prompt-wars",
         title: "Google Prompt Wars",
         role: "Volunteer · Social Media, Tech Support & Design",
-        date: "2026",
+        date: "4 Dec 2026",
         summary:
           "Helped run Google Prompt Wars at ACE Engineering College: promoted the event through Instagram reels, supported the technical team on the event day, and designed posters.",
         // TODO: replace this placeholder with a real event photo in /public/images/ and update the path.
         imageSrc: "/images/event-google-prompt-wars.svg",
         imageAlt: "Google Prompt Wars event at ACE Engineering College",
         caption: "Volunteering at Google Prompt Wars, ACE Engineering College.",
+      },
+      {
+        id: "innovantage-26",
+        title: "INNOVANTAGE'26",
+        role: "Technical Support Team",
+        date: "12–14 Oct 2025",
+        summary:
+          "Part of the technical support team across the three-day INNOVANTAGE'26 tech event at ACE Engineering College, handling technical setups and smooth on-ground operations during sessions.",
+        // TODO: replace with your INNOVANTAGE'26 photo in /public/images/
+        imageSrc: "/images/event-innovantage.svg",
+        imageAlt: "INNOVANTAGE'26 three-day tech event at ACE Engineering College",
+        caption: "Technical Support Team at INNOVANTAGE'26, ACE Engineering College.",
       },
     ],
   },
@@ -346,7 +369,7 @@ export const portfolioData: PortfolioData = {
     subtitle: "Background, focus, and core technical toolkit.",
     story: [
       "I am A. J. Rakshith Kumar, a data science and machine learning student interested in turning messy data into clear, working software.",
-      "I am a B.Tech CSE student at ACE Engineering College. I learn by building end to end, from raw data and a database to a trained model and a deployed dashboard, as in RedLine and AirSense.",
+      "I am a B.Tech CSE student (2025–2029) at ACE Engineering College, Hyderabad. I learn by building end to end, from raw data and a database to a trained model and a deployed dashboard, as in RedLine, AirSense, and Shadow Rival.",
     ],
     lookingFor:
       "Currently looking for Data Science / Machine Learning internships and real-time project collaborations.",

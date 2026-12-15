@@ -12,7 +12,7 @@
   </g>
   <rect x="28" y="28" width="744" height="444" fill="none" stroke="#E10600" stroke-width="2" />
   <rect x="48" y="48" width="164" height="30" fill="#E10600" />
-  <text x="130" y="68" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">04 / EVENT PHOTO</text>
-  <text x="400" y="235" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" letter-spacing="2">GOOGLE PROMPT WARS</text>
-  <text x="400" y="278" text-anchor="middle" fill="#B3B3B3" font-family="system-ui, -apple-system, sans-serif" font-size="16">[TODO: Replace /public/images/event-google-prompt-wars.svg with your photo]</text>
+  <text x="130" y="68" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">04 / EVENT</text>
+  <text x="400" y="232" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" letter-spacing="2">GOOGLE PROMPT WARS</text>
+  <text x="400" y="274" text-anchor="middle" fill="#B3B3B3" font-family="system-ui, -apple-system, sans-serif" font-size="16">ACE Engineering College · 4 Dec 2026</text>
 </svg>
