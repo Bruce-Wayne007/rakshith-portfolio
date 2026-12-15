@@ -275,8 +275,8 @@ export default function HomePage() {
                           {cert.note}
                         </p>
 
-                        <div className="mt-4">
-                          {hasCredential ? (
+                        {hasCredential && (
+                          <div className="mt-4">
                             <a
                               href={cert.credentialUrl}
                               target="_blank"
@@ -289,12 +289,8 @@ export default function HomePage() {
                                 aria-hidden="true"
                               />
                             </a>
-                          ) : (
-                            <span className="text-xs text-neutral-400">
-                              Credential link: [TODO]
-                            </span>
-                          )}
-                        </div>
+                          </div>
+                        )}
                       </article>
                     );
                   })}

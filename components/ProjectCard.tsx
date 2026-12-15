@@ -79,42 +79,35 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
         </div>
       </div>
 
-      <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-neutral-800 pt-4">
-        {hasLive ? (
-          <a
-            href={project.liveUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded bg-[#E10600] px-3.5 py-2 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#B80500]"
-            aria-label={`Open live site for ${project.title}`}
-          >
-            <span>Live</span>
-            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-          </a>
-        ) : (
-          <span className="inline-flex items-center gap-1.5 rounded border border-neutral-800 bg-[#0D0D0D] px-3 py-1.5 text-xs font-medium text-neutral-400">
-            Live: [TODO]
-          </span>
-        )}
+      {(hasLive || hasGithub) && (
+        <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-neutral-800 pt-4">
+          {hasLive && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded bg-[#E10600] px-3.5 py-2 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-[#B80500]"
+              aria-label={`Open live site for ${project.title}`}
+            >
+              <span>Live</span>
+              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+          )}
 
-        {hasGithub ? (
-          <a
-            href={project.githubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded border border-neutral-700 bg-[#1A1A1A] px-3.5 py-2 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:border-white"
-            aria-label={`View GitHub repository for ${project.title}`}
-          >
-            <Code2 className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>GitHub</span>
-          </a>
-        ) : (
-          <span className="inline-flex items-center gap-1.5 rounded border border-neutral-800 bg-[#0D0D0D] px-3 py-1.5 text-xs font-medium text-neutral-400">
-            <Code2 className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>GitHub: [TODO]</span>
-          </span>
-        )}
-      </div>
+          {hasGithub && (
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded border border-neutral-700 bg-[#1A1A1A] px-3.5 py-2 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:border-white"
+              aria-label={`View GitHub repository for ${project.title}`}
+            >
+              <Code2 className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>GitHub</span>
+            </a>
+          )}
+        </div>
+      )}
     </article>
   );
 }

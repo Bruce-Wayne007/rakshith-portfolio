@@ -234,32 +234,46 @@ export const portfolioData: PortfolioData = {
         status: "shipped",
         enabled: true,
         problem:
-          "City-wide air quality numbers hide big differences between neighbourhoods, so people can't tell how polluted the air will be where they actually live, work or travel.",
+          "City-wide air quality numbers hide large neighbourhood differences, making it hard to tell how polluted the air will be where you actually live, work, or travel.",
         whatIBuilt:
-          "A hyperlocal air quality forecaster that predicts AQI per neighbourhood across multiple cities, with a purpose-built database and a dashboard, deployed entirely on Vercel.",
-        // TODO: replace with the exact tools you used (model, data source, charts).
-        techStack: ["Python", "Machine Learning", "AQI data APIs", "Vercel"],
-        // TODO: replace with one real metric from your evaluation (e.g. MAE vs a baseline).
+          "A hyperlocal 48-hour CPCB AQI and PM2.5 forecaster for 8 Indian cities (72 neighbourhoods), with offline LightGBM training, exported JSON trees, SHAP top-3 drivers, Neon Postgres, a daily Vercel cron refresh, and a Leaflet map & forecast UI.",
+        techStack: [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "Python",
+          "LightGBM",
+          "SHAP",
+          "Neon Postgres",
+          "Leaflet",
+        ],
         result:
-          "Forecasts AQI at neighbourhood level for multiple cities, deployed live on Vercel.",
-        liveUrl: "", // TODO: add your AirSense Vercel URL
-        githubUrl: "", // TODO: add your AirSense GitHub repo URL
+          "LightGBM achieved 2.1 MAE at +1 h (96.5% category accuracy) and 28.1 MAE at +24 h vs 30.8 persistence baseline across 72 areas (modelled estimates from Open-Meteo CAMS data).",
+        liveUrl: "https://airsense-rakshh1.vercel.app",
+        githubUrl: "https://github.com/Bruce-Wayne007/AirSense",
       },
       {
         id: "shadow-rival",
         title: "Shadow Rival",
-        status: "in-progress",
+        status: "shipped",
         enabled: true,
         problem:
-          "Solo shadowboxing has no feedback and no opponent, so players repeat the same habits and stop improving.",
+          "Solo shadowboxing gives no feedback and no opponent, so players repeat the same habits and stop improving.",
         whatIBuilt:
-          "A webcam shadowboxing game where the opponent learns your habits, such as your favourite combos and your timing, and adapts its attacks and defence to exploit them.",
-        // TODO: replace with the exact tools you are using.
-        techStack: ["Webcam input", "Real-time pose tracking", "Adaptive opponent logic"],
+          "A browser-based webcam shadowboxing arena using MediaPipe Pose, 1D Kalman smoothing, and a 9-class kinematic classifier paired with online ML models (Frequency, Markov Chain, Thompson Sampling Bandit) that adapt to your punch habits, plus a Neon Postgres leaderboard.",
+        techStack: [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "MediaPipe Pose",
+          "Markov & Bandit AI",
+          "Neon Postgres",
+          "Vitest",
+        ],
         result:
-          "In progress: building the first playable prototype. Live demo coming soon.",
-        liveUrl: "", // TODO: add the Vercel URL once deployed
-        githubUrl: "", // TODO: add the GitHub repo URL
+          "Classifies 9 moves client-side at 30+ FPS with zero video uploaded; in scripted combo simulations, Markov & Thompson Bandit reach ~67–68% prediction accuracy by Round 3 vs ~22% frequency baseline.",
+        liveUrl: "https://shadow-rival.vercel.app",
+        githubUrl: "https://github.com/Bruce-Wayne007/shadow-rival",
       },
     ],
   },
@@ -351,7 +365,7 @@ export const portfolioData: PortfolioData = {
         category: "Data & Databases",
         items: [
           "SQL",
-          "SQLite",
+          "SQLite & Neon Postgres",
           "Relational schema design",
           "Data cleaning & EDA",
         ],
