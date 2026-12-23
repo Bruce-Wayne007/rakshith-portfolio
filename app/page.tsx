@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { portfolioData } from "@/content/data";
 import { CopyEmailButton } from "@/components/CopyEmailButton";
+import { EventPhotoGallery } from "@/components/EventPhotoGallery";
 import { Reveal } from "@/components/MotionPrimitives";
 import { Navbar } from "@/components/Navbar";
 import { ProjectCard } from "@/components/ProjectCard";
@@ -319,49 +320,51 @@ export default function HomePage() {
                 events.items.length >= 3 ? "lg:grid-cols-3" : ""
               }`}
             >
-              {events.items.map((eventItem, index) => (
-                <Reveal key={eventItem.id} delay={index * 0.06} className="h-full">
-                  <article className="flex h-full flex-col overflow-hidden rounded-lg border border-neutral-800 bg-[#141414] transition-colors duration-200 hover:border-[#E10600]/70">
-                    <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-neutral-800 bg-[#0D0D0D]">
-                      <Image
-                        src={eventItem.imageSrc}
-                        alt={eventItem.imageAlt}
-                        width={800}
-                        height={500}
-                        sizes={
-                          events.items.length >= 3
-                            ? "(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                            : "(max-width: 768px) 100vw, 50vw"
-                        }
-                        className="h-full w-full object-cover"
+              {events.items.map((eventItem, index) => {
+                const photos =
+                  eventItem.images && eventItem.images.length > 0
+                    ? eventItem.images
+                    : [{ src: eventItem.imageSrc, alt: eventItem.imageAlt }];
+                const imageSizes =
+                  events.items.length >= 3
+                    ? "(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    : "(max-width: 768px) 100vw, 50vw";
+
+                return (
+                  <Reveal key={eventItem.id} delay={index * 0.06} className="h-full">
+                    <article className="flex h-full flex-col overflow-hidden rounded-lg border border-neutral-800 bg-[#141414] transition-colors duration-200 hover:border-[#E10600]/70">
+                      <EventPhotoGallery
+                        title={eventItem.title}
+                        photos={photos}
+                        sizes={imageSizes}
                       />
-                    </div>
 
-                    <div className="flex flex-1 flex-col p-6">
-                      <div className="flex flex-wrap items-baseline justify-between gap-2">
-                        <h3 className="font-display text-3xl tracking-wide text-white">
-                          {eventItem.title}
-                        </h3>
-                        <span className="font-mono text-xs text-[#FF524C]">
-                          {eventItem.date}
-                        </span>
+                      <div className="flex flex-1 flex-col p-6">
+                        <div className="flex flex-wrap items-baseline justify-between gap-2">
+                          <h3 className="font-display text-3xl tracking-wide text-white">
+                            {eventItem.title}
+                          </h3>
+                          <span className="font-mono text-xs text-[#FF524C]">
+                            {eventItem.date}
+                          </span>
+                        </div>
+
+                        <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-neutral-400">
+                          {eventItem.role}
+                        </p>
+
+                        <p className="mt-4 flex-1 text-sm leading-relaxed text-neutral-200">
+                          {eventItem.summary}
+                        </p>
+
+                        <p className="mt-4 border-t border-neutral-800 pt-3 text-xs text-neutral-400">
+                          {eventItem.caption}
+                        </p>
                       </div>
-
-                      <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-neutral-400">
-                        {eventItem.role}
-                      </p>
-
-                      <p className="mt-4 flex-1 text-sm leading-relaxed text-neutral-200">
-                        {eventItem.summary}
-                      </p>
-
-                      <p className="mt-4 border-t border-neutral-800 pt-3 text-xs text-neutral-400">
-                        {eventItem.caption}
-                      </p>
-                    </div>
-                  </article>
-                </Reveal>
-              ))}
+                    </article>
+                  </Reveal>
+                );
+              })}
             </div>
           </div>
         </section>

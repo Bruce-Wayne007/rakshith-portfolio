@@ -45,6 +45,10 @@ export interface EventItem {
   summary: string;
   imageSrc: string;
   imageAlt: string;
+  images?: Array<{
+    src: string;
+    alt: string;
+  }>;
   caption: string;
 }
 
@@ -331,9 +335,9 @@ export const portfolioData: PortfolioData = {
         date: "13 Dec 2026",
         summary:
           "Served as Point of Contact (POC) for Crowd Management at Creators Growth 3.0 in Hyderabad, a large regional creator and entrepreneurship summit bringing together hundreds of creators, speakers, and founders for sessions and networking.",
-        // TODO: replace with your Creators Growth 3.0 photo in /public/images/
-        imageSrc: "/images/event-creators-growth.svg",
-        imageAlt: "Creators Growth 3.0 event in Hyderabad",
+        imageSrc: "/images/event-creators-growth.jpg",
+        imageAlt:
+          "Organizing team on stage at Creators Growth 3.0 in Hyderabad",
         caption: "POC of Crowd Management at Creators Growth 3.0, Hyderabad.",
       },
       {
@@ -342,11 +346,21 @@ export const portfolioData: PortfolioData = {
         role: "Volunteer · Social Media, Tech Support & Design",
         date: "4 Dec 2026",
         summary:
-          "Helped run Google Prompt Wars at ACE Engineering College: promoted the event through Instagram reels, supported the technical team on the event day, and designed posters.",
-        // TODO: replace this placeholder with a real event photo in /public/images/ and update the path.
-        imageSrc: "/images/event-google-prompt-wars.svg",
-        imageAlt: "Google Prompt Wars event at ACE Engineering College",
-        caption: "Volunteering at Google Prompt Wars, ACE Engineering College.",
+          "Helped run Google Prompt Wars (PromptWars × InTheLoop) at ACE Engineering College: promoted the event through Instagram reels, supported the technical team on the event day, and designed posters.",
+        imageSrc: "/images/event-google-prompt-wars-1.jpg",
+        imageAlt:
+          "Organizing team on stage at Google Hackathon PromptWars x InTheLoop, ACE Engineering College",
+        images: [
+          {
+            src: "/images/event-google-prompt-wars-1.jpg",
+            alt: "Organizing team on stage at Google Hackathon PromptWars x InTheLoop, ACE Engineering College",
+          },
+          {
+            src: "/images/event-google-prompt-wars-2.jpg",
+            alt: "Participants and organizers group photo at Google Hackathon PromptWars x InTheLoop, ACE Engineering College",
+          },
+        ],
+        caption: "Volunteering at Google Prompt Wars (PromptWars × InTheLoop), ACE Engineering College.",
       },
       {
         id: "innovantage-26",
@@ -355,9 +369,23 @@ export const portfolioData: PortfolioData = {
         date: "12–14 Oct 2025",
         summary:
           "Part of the technical support team across the three-day INNOVANTAGE'26 tech event at ACE Engineering College, handling technical setups and smooth on-ground operations during sessions.",
-        // TODO: replace with your INNOVANTAGE'26 photo in /public/images/
-        imageSrc: "/images/event-innovantage.svg",
-        imageAlt: "INNOVANTAGE'26 three-day tech event at ACE Engineering College",
+        imageSrc: "/images/event-innovantage-day1.jpg",
+        imageAlt:
+          "Technical support and organizing team on Day 1 of INNOVANTAGE'26 at ACE Engineering College",
+        images: [
+          {
+            src: "/images/event-innovantage-day1.jpg",
+            alt: "Day 1 organizing team photo at INNOVANTAGE'26, ACE Engineering College",
+          },
+          {
+            src: "/images/event-innovantage-day2.jpg",
+            alt: "Day 2 stage group photo at INNOVANTAGE'26, ACE Engineering College",
+          },
+          {
+            src: "/images/event-innovantage-day3.jpg",
+            alt: "Day 3 closing group photo at INNOVANTAGE'26, ACE Engineering College",
+          },
+        ],
         caption: "Technical Support Team at INNOVANTAGE'26, ACE Engineering College.",
       },
     ],
